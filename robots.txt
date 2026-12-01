@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chris8less.github.io/dopedev-legal/sitemap.xml
